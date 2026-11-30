@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
-  "issue": 46,
-  "reviewedAt": "2026-11-23",
+  "issue": 47,
+  "reviewedAt": "2026-11-30",
   "verdict": "NO",
   "subtitle": {
-    "en": "The chips got optimization, the molecules got a quiz, and the phone acquired a colleague.",
-    "es": "Los chips recibieron optimización, las moléculas un examen y el teléfono un compañero de trabajo."
+    "en": "Proteins got blueprints, planets got leads, and social advice got a lie detector.",
+    "es": "Las proteínas recibieron planos, los planetas pistas y el consejo social un detector de mentiras."
   },
   "criteria": [
     {
       "id": "superhuman-generality",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "The sources cover chip optimization, medicinal-chemistry evaluation, and automated business calls. They do not establish reliable best-human performance across most consequential domains.",
-        "es": "Las fuentes tratan de optimización de chips, evaluación de química medicinal y llamadas automatizadas a empresas. No establecen un rendimiento fiable al nivel de los mejores humanos en la mayoría de ámbitos relevantes."
+        "en": "The sources cover protein design, candidate exoplanet searches, and social-reasoning evaluation. They do not establish reliable best-human performance across most consequential domains.",
+        "es": "Las fuentes tratan de diseño de proteínas, búsqueda de exoplanetas candidatos y evaluación de razonamiento social. No establecen un rendimiento fiable al nivel de los mejores humanos en la mayoría de ámbitos relevantes."
       }
     },
     {
       "id": "closed-loop-improvement",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "The sources describe bounded design, evaluation, and calling tasks, but not an autonomous feedback loop that improves a system's general capabilities.",
-        "es": "Las fuentes describen tareas acotadas de diseño, evaluación y llamadas, pero no un bucle autónomo de retroalimentación que mejore las capacidades generales de un sistema."
+        "en": "The sources describe bounded design, search, and evaluation tasks, but not an autonomous feedback loop that improves a system's general capabilities.",
+        "es": "Las fuentes describen tareas acotadas de diseño, búsqueda y evaluación, pero no un bucle autónomo de retroalimentación que mejore las capacidades generales de un sistema."
       }
     },
     {
       "id": "self-sustaining-acceleration",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "Chip design, chemistry benchmarks, and business calling may aid particular workflows, but none demonstrates AI-driven advances sustaining faster subsequent rounds without human-led research and infrastructure.",
-        "es": "El diseño de chips, las pruebas de química y las llamadas a empresas pueden ayudar a flujos concretos, pero ninguno demuestra avances de IA que sostengan rondas posteriores más rápidas sin investigación e infraestructura dirigidas por humanos."
+        "en": "Protein design, astronomical searches, and social evaluation may aid particular workflows, but none demonstrates AI-driven advances sustaining faster subsequent rounds without human-led research and infrastructure.",
+        "es": "El diseño de proteínas, las búsquedas astronómicas y la evaluación social pueden ayudar a flujos concretos, pero ninguno demuestra avances de IA que sostengan rondas posteriores más rápidas sin investigación e infraestructura dirigidas por humanos."
       }
     },
     {
@@ -43,54 +43,54 @@
   ],
   "stories": [
     {
-      "href": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "href": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
       "publisher": "OpenAI",
-      "publishedAt": "2026-11-18",
+      "publishedAt": "2026-11-24",
       "headline": {
-        "en": "OpenAI reported model-assisted optimization of chip circuits and RISC-V designs",
-        "es": "OpenAI informó de optimización asistida por modelos de circuitos de chips y diseños RISC-V"
+        "en": "OpenAI reported laboratory tests of GPT-6 protein designs across five targets",
+        "es": "OpenAI informó de pruebas de laboratorio de diseños proteicos de GPT-6 en cinco dianas"
       },
       "label": {
-        "en": "Silicon gets help",
-        "es": "Silicio con ayuda"
+        "en": "Proteins on paper",
+        "es": "Proteínas sobre el papel"
       },
       "summary": {
-        "en": "OpenAI reports that its models optimized compute circuits used in Jalapeño silicon and improved RISC-V core designs, including work with AMD. The reported applications are specific engineering tasks, not evidence of broad autonomous engineering or recursive self-improvement.",
-        "es": "OpenAI informa de que sus modelos optimizaron circuitos de cálculo usados en silicio Jalapeño y mejoraron diseños de núcleos RISC-V, incluido trabajo con AMD. Las aplicaciones descritas son tareas de ingeniería específicas, no evidencia de ingeniería autónoma amplia ni de mejora recursiva."
+        "en": "OpenAI reports that GPT-6 models designed protein shapes and sequences with reasoning and code. In tests with Onava, designs showed binding evidence across five targets; specialized models also supplied sequences and selected candidates. This is bounded biological design work, not general autonomous science or recursive self-improvement.",
+        "es": "OpenAI informa de que modelos GPT-6 diseñaron formas y secuencias proteicas mediante razonamiento y código. En pruebas con Onava, los diseños mostraron evidencia de unión en cinco dianas; modelos especializados también aportaron secuencias y seleccionaron candidatos. Es trabajo acotado de diseño biológico, no ciencia autónoma general ni mejora recursiva."
       }
     },
     {
-      "href": "https://openai.com/index/introducing-medchembench/",
+      "href": "https://openai.com/index/searching-for-distant-planets-with-astra/",
       "publisher": "OpenAI",
-      "publishedAt": "2026-11-20",
+      "publishedAt": "2026-11-24",
       "headline": {
-        "en": "OpenAI released MedChemBench to evaluate AI on medicinal-chemistry tasks",
-        "es": "OpenAI publicó MedChemBench para evaluar IA en tareas de química medicinal"
+        "en": "OpenAI described Astra and Codex searches for potential exoplanets in public data",
+        "es": "OpenAI describió búsquedas con Astra y Codex de posibles exoplanetas en datos públicos"
       },
       "label": {
-        "en": "Molecules take a test",
-        "es": "Examen para moléculas"
+        "en": "Planets, pending",
+        "es": "Planetas, pendientes"
       },
       "summary": {
-        "en": "OpenAI introduced MedChemBench, a benchmark for reading molecular structures, interpreting experimental results, and choosing compounds to test in early drug discovery. It measures performance on a defined scientific domain; it does not show general autonomy or self-sustaining acceleration.",
-        "es": "OpenAI presentó MedChemBench, un referente para leer estructuras moleculares, interpretar resultados experimentales y elegir compuestos que probar en descubrimiento temprano de fármacos. Mide rendimiento en un ámbito científico definido; no muestra autonomía general ni aceleración autosostenida."
+        "en": "OpenAI described two amateur astronomers using Codex and Astra to search public Kepler, TESS, and other telescope data. The searches produced potential exoplanet signals now undergoing or awaiting independent assessment, not confirmed discoveries or an autonomous scientific system.",
+        "es": "OpenAI describió a dos astrónomos aficionados que usaron Codex y Astra para buscar en datos públicos de Kepler, TESS y otros telescopios. Las búsquedas produjeron señales de posibles exoplanetas que están en evaluación independiente o la esperan, no descubrimientos confirmados ni un sistema científico autónomo."
       }
     },
     {
-      "href": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+      "href": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
       "publisher": "Google Research",
-      "publishedAt": "2026-11-20",
+      "publishedAt": "2026-11-25",
       "headline": {
-        "en": "Google Research described Gemini using Duplex to call businesses for users",
-        "es": "Google Research describió cómo Gemini usa Duplex para llamar a empresas por los usuarios"
+        "en": "Google Research introduced a framework for evaluating assistants' social reasoning",
+        "es": "Google Research presentó un marco para evaluar el razonamiento social de asistentes"
       },
       "label": {
-        "en": "The phone joins in",
-        "es": "El teléfono se suma"
+        "en": "Social tests, verified",
+        "es": "Pruebas sociales verificadas"
       },
       "summary": {
-        "en": "Google Research described a Gemini capability that uses Google Duplex to call local businesses, ask questions, and relay answers for users. It extends a constrained consumer-assistance workflow, not an independently operating general agent or self-improving system.",
-        "es": "Google Research describió una capacidad de Gemini que usa Google Duplex para llamar a comercios locales, hacer preguntas y transmitir respuestas a los usuarios. Amplía un flujo de ayuda al consumidor acotado, no un agente general que opere de forma independiente ni un sistema que se auto-mejore."
+        "en": "Google Research introduced an open evaluation framework using multi-agent simulations with hidden motives as verifiable ground truth. Across 12 LLMs, subjective user framing made social reasoning harder and clarification questions were underused. It measures a defined assistant capability rather than demonstrating general autonomy or self-improvement.",
+        "es": "Google Research presentó un marco abierto de evaluación con simulaciones multiagente y motivos ocultos como verdad de referencia verificable. En 12 LLM, el encuadre subjetivo del usuario dificultó el razonamiento social y se infrautilizaron las preguntas aclaratorias. Mide una capacidad definida de asistente, no demuestra autonomía general ni auto-mejora."
       }
     }
   ]
