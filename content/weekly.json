@@ -1,96 +1,96 @@
 {
   "schemaVersion": 1,
-  "issue": 48,
-  "reviewedAt": "2026-12-14",
+  "issue": 49,
+  "reviewedAt": "2026-12-21",
   "verdict": "NO",
   "subtitle": {
-    "en": "Astra got an upgrade, molecules got reconstructions, and memory learned to pack lighter.",
-    "es": "Astra se actualizó, las moléculas se reconstruyeron y la memoria aprendió a viajar ligera."
+    "en": "The agents got busier, the proofs got shorter, and the security team got a new measuring tape.",
+    "es": "Los agentes se atarearon, las pruebas se acortaron y seguridad estrenó cinta métrica."
   },
   "criteria": [
     {
       "id": "superhuman-generality",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "The sources report a flagship-model release, a molecular-structure benchmark, and context-memory measurements. They do not establish reliable best-human performance across most consequential domains.",
-        "es": "Las fuentes informan de un modelo insignia, una prueba de referencia de estructuras moleculares y mediciones de memoria de contexto. No establecen un rendimiento fiable al nivel de los mejores humanos en la mayoría de ámbitos relevantes."
+        "en": "The sources describe bounded cyber exploitation, research-workflow decisions, and cryptographic provenance proofs. They do not establish reliable best-human performance across most consequential domains.",
+        "es": "Las fuentes describen explotación cibernética acotada, decisiones en flujos de investigación y pruebas criptográficas de procedencia. No establecen rendimiento fiable al nivel de los mejores humanos en la mayoría de ámbitos relevantes."
       }
     },
     {
       "id": "closed-loop-improvement",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "The sources describe a released model, bounded molecular reconstruction, and a trend measurement, but not an autonomous feedback loop that improves a system's general capabilities.",
-        "es": "Las fuentes describen un modelo publicado, reconstrucción molecular acotada y una medición de tendencias, pero no un bucle autónomo que mejore las capacidades generales de un sistema."
+        "en": "The sources document agent-guided work and verification methods, but not an autonomous feedback loop that improves a system's general capabilities.",
+        "es": "Las fuentes documentan trabajo guiado por agentes y métodos de verificación, pero no un bucle autónomo que mejore las capacidades generales de un sistema."
       }
     },
     {
       "id": "self-sustaining-acceleration",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "Better models, molecular-analysis benchmarks, and more efficient context memory may aid particular workflows, but none demonstrates AI-driven advances sustaining faster subsequent rounds without human-led research and infrastructure.",
-        "es": "Mejores modelos, pruebas de referencia de análisis molecular y memoria de contexto más eficiente pueden ayudar a flujos concretos, pero ninguno demuestra avances de IA que sostengan rondas posteriores más rápidas sin investigación e infraestructura humanas."
+        "en": "The developments may improve particular research, security, and auditing workflows, but none demonstrates AI-driven advances sustaining faster subsequent rounds without human-led research and infrastructure.",
+        "es": "Los avances pueden mejorar flujos concretos de investigación, seguridad y auditoría, pero ninguno demuestra avances de IA que sostengan rondas posteriores más rápidas sin investigación e infraestructura humanas."
       }
     },
     {
       "id": "forecasting-regime-broken",
       "status": "not_met",
       "evidenceSummary": {
-        "en": "These are documented advances in a model, a specialized scientific benchmark, and inference efficiency. Their capabilities and limits remain amenable to ordinary technical evaluation and do not establish a broken forecasting regime.",
-        "es": "Son avances documentados en un modelo, una prueba de referencia científica especializada y eficiencia de inferencia. Sus capacidades y límites siguen siendo analizables mediante evaluación técnica habitual y no establecen un régimen de predicción roto."
+        "en": "These are documented advances in cyber testing, research oversight, and inference verification. Their capabilities and limits remain amenable to ordinary technical evaluation and do not establish a broken forecasting regime.",
+        "es": "Son avances documentados en pruebas cibernéticas, supervisión de investigación y verificación de inferencia. Sus capacidades y límites siguen siendo analizables mediante evaluación técnica habitual y no establecen un régimen de predicción roto."
       }
     }
   ],
   "stories": [
     {
-      "href": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "href": "https://openai.com/index/dynamic-weird-machine-programming/",
       "publisher": "OpenAI",
-      "publishedAt": "2026-12-11",
+      "publishedAt": "2026-12-18",
       "headline": {
-        "en": "OpenAI introduced GPT-6.3 Astra, a new flagship model for coding and professional work",
-        "es": "OpenAI presentó GPT-6.3 Astra, un nuevo modelo insignia para programación y trabajo profesional"
+        "en": "OpenAI reported model-guided exploitation of an NGINX HTTP/2 vulnerability",
+        "es": "OpenAI informó de explotación guiada por modelos de una vulnerabilidad HTTP/2 de NGINX"
       },
       "label": {
-        "en": "Astra's next shift",
-        "es": "El siguiente turno de Astra"
+        "en": "The exploit improvises",
+        "es": "El exploit improvisa"
       },
       "summary": {
-        "en": "OpenAI introduced GPT-6.3 Astra as its flagship model for coding, visual design, and professional work. It reports a 65.8% result on Terminal-Bench 4.1, above the two named comparison models. The release documents improved bounded capabilities, not reliable general autonomy or recursive self-improvement.",
-        "es": "OpenAI presentó GPT-6.3 Astra como su modelo insignia para programación, diseño visual y trabajo profesional. Informa de un 65,8 % en Terminal-Bench 4.1, por encima de los dos modelos de comparación citados. El lanzamiento documenta capacidades acotadas mejores, no autonomía general fiable ni mejora recursiva."
+        "en": "OpenAI described using GPT-6 Cyber to adapt an exploit at runtime against an NGINX HTTP/2 flaw in a controlled test. It says the model-guided approach reached code execution in every observed Rocky Linux run, while a hardcoded exploit stopped. This is a bounded security experiment, not general autonomy or recursive self-improvement.",
+        "es": "OpenAI describió el uso de GPT-6 Cyber para adaptar en tiempo de ejecución un exploit contra un fallo HTTP/2 de NGINX en una prueba controlada. Afirma que el enfoque guiado por modelo logró ejecución de código en todas las ejecuciones observadas de Rocky Linux, mientras un exploit codificado se detuvo. Es un experimento de seguridad acotado, no autonomía general ni mejora recursiva."
       }
     },
     {
-      "href": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "href": "https://openai.com/index/human-oversight-of-ai-research/",
       "publisher": "OpenAI",
-      "publishedAt": "2026-12-10",
+      "publishedAt": "2026-12-15",
       "headline": {
-        "en": "OpenAI and Ligo Biosciences reported a 100-task benchmark for molecular reconstruction",
-        "es": "OpenAI y Ligo Biosciences informaron de una prueba de referencia de 100 tareas para reconstrucción molecular"
+        "en": "OpenAI measured human oversight of agent-mediated AI research",
+        "es": "OpenAI midió la supervisión humana de investigación de IA mediada por agentes"
       },
       "label": {
-        "en": "Maps, not miracles",
-        "es": "Mapas, no milagros"
+        "en": "Someone check the notes",
+        "es": "Que alguien revise las notas"
       },
       "summary": {
-        "en": "OpenAI and Ligo Biosciences introduced CryoAnalysisBench, 100 cryo-electron-microscopy tasks for testing molecular reconstruction. OpenAI says GPT-6.2 Astra matched expert results on some simpler structures, while complex cases remained harder. This is a specialized scientific evaluation, not autonomous general research.",
-        "es": "OpenAI y Ligo Biosciences presentaron CryoAnalysisBench, una prueba de referencia de 100 tareas de criomicroscopía electrónica para evaluar reconstrucción molecular. OpenAI afirma que GPT-6.2 Astra igualó resultados expertos en algunas estructuras más simples, mientras los casos complejos siguieron siendo más difíciles. Es una evaluación científica especializada, no investigación general autónoma."
+        "en": "OpenAI analyzed 150,000 internal context windows to measure research-design decisions made by Codex. It reports that such decisions grew 16-fold from April to November, while researchers answered 51% of questions correctly about decisions rated most important. The study measures oversight limits in a specific workflow, not autonomous scientific progress.",
+        "es": "OpenAI analizó 150.000 ventanas de contexto internas para medir decisiones de diseño de investigación tomadas por Codex. Informa de que esas decisiones crecieron 16 veces de abril a noviembre, mientras investigadores respondieron correctamente al 51 % de preguntas sobre las decisiones consideradas más importantes. El estudio mide límites de supervisión en un flujo concreto, no progreso científico autónomo."
       }
     },
     {
-      "href": "https://epoch.ai/data-insights/context-cache-efficiency-open-models",
-      "publisher": "Epoch AI",
-      "publishedAt": "2026-12-10",
+      "href": "https://www.anthropic.com/research/progress-on-flashprove",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-12-17",
       "headline": {
-        "en": "Epoch AI measured rising context-memory efficiency in 79 open-weight models",
-        "es": "Epoch AI midió el aumento de eficiencia de memoria de contexto en 79 modelos abiertos"
+        "en": "Anthropic updated FlashProve with faster and longer cryptographic inference proofs",
+        "es": "Anthropic actualizó FlashProve con pruebas criptográficas de inferencia más rápidas y largas"
       },
       "label": {
-        "en": "A lighter suitcase",
-        "es": "Una maleta más ligera"
+        "en": "Receipts for replies",
+        "es": "Recibos para respuestas"
       },
       "summary": {
-        "en": "Epoch AI analyzed 79 open-weight models released since July 2023 and found that context tokens stored per GB of memory per layer rose 2.3× annually. It cautions that layers may not perform the same computations. This measures a hardware-and-model efficiency trend, not an autonomous system improving itself.",
-        "es": "Epoch AI analizó 79 modelos abiertos publicados desde julio de 2023 y halló que los tokens de contexto almacenados por GB de memoria y capa crecieron 2,3 veces al año. Advierte que las capas pueden no realizar los mismos cálculos. Mide una tendencia de eficiencia de hardware y modelos, no un sistema autónomo que se mejora a sí mismo."
+        "en": "Anthropic released an update to its open-source FlashProve prototype, which cryptographically proves that a reply is consistent with a committed model. It reports up to 3,680 proved tokens per second per H100 on 1,000-token requests and support for up to 256,000 tokens in long-context mode. This is inference verification infrastructure, not a system improving itself.",
+        "es": "Anthropic publicó una actualización de su prototipo abierto FlashProve, que prueba criptográficamente que una respuesta es coherente con un modelo comprometido. Informa de hasta 3.680 tokens probados por segundo por H100 en solicitudes de 1.000 tokens y soporte de hasta 256.000 tokens en modo de contexto largo. Es infraestructura de verificación de inferencia, no un sistema que se mejora a sí mismo."
       }
     }
   ]
