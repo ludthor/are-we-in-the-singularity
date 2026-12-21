@@ -87,7 +87,17 @@ jobs:
             core.setOutput("existing_pr", existing?.html_url ?? "");
             core.setOutput("should_run", !alreadyPublished ? "true" : "false");
             if (alreadyPublished) {
-              core.notice(`Skipping because issue ${approved.issue} is already published for ${reviewDate}.`);
+              core.notice(`Issue ${approved.issue} is already merged. Checking both production routes.`);
+              for (const route of ["https://singularity-now.pages.dev/", "https://singularity-now.pages.dev/es/"]) {
+                const response = await fetch(route, { signal: AbortSignal.timeout(15000), redirect: "error" });
+                const html = await response.text();
+                const current = approved.stories.every(({ href }) =>
+                  html.includes('href="' + href.replaceAll("&", "&amp;") + '"')
+                );
+                if (!response.ok || !current) {
+                  throw new Error(`Could not verify issue ${approved.issue} on ${route}. Check the deployment before retrying.`);
+                }
+              }
             } else if (existing) {
               core.notice(`Refreshing retryable audit pull request ${existing.html_url}.`);
             }
@@ -490,7 +500,7 @@ jobs:
             let rawDetail = process.env.FAILURE_DETAIL;
             if (process.env.PREFLIGHT_RESULT === "failure") {
               rawStage = "preflight";
-              rawDetail = "The workflow preflight failed while checking release credentials or the current publication state.";
+              rawDetail = "Check release credentials and publication status. If today’s issue is merged, verify both production routes and retry the failed deployment after correcting its cause.";
             } else if (process.env.DEPLOY_RESULT === "failure") {
               rawStage = "deploy";
               rawDetail = "The weekly pull request was merged, but the exact merge commit could not be deployed to Cloudflare Pages.";
