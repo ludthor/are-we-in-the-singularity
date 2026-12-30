@@ -108,14 +108,23 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
+          log="$(mktemp)"
+          trap 'rm -f "$log"' EXIT
           attempt=1
           until npx wrangler pages deploy dist/client \
             --project-name singularity-now \
-            --branch main; do
+            --branch main >"$log" 2>&1; do
+            if grep -Eiq 'invalid access token|authentication error|code: (9109|10000|10429)|rate limit' "$log"; then
+              echo "::error::Cloudflare rejected authentication or rate-limited the request. Check CLOUDFLARE_API_TOKEN and account access before retrying."
+              grep -Eo 'code: (9109|10000|10429)' "$log" || true
+              exit 1
+            fi
+            cat "$log"
             if [ "$attempt" -ge 3 ]; then
               echo "Cloudflare Pages deployment failed after $attempt attempts." >&2
               exit 1
             fi
+            sleep "$((attempt * 10))"
             attempt=$((attempt + 1))
             echo "Retrying Cloudflare Pages deployment (attempt $attempt of 3)." >&2
           done
